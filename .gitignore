@@ -1,0 +1,9 @@
+build/
+*.o
+claw
+claw-stripped
+claw-nmagic
+*.swp
+*.swo
+*~
+.env
